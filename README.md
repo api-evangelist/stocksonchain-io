@@ -1,4 +1,4 @@
-# stocksonchain-io
+# Stocks On Chain
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-stocksonchain-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://stocksonchain.io/
+Stocks On Chain is an independent information service that provides a free, read‑only directory of tokenized stocks. It aggregates public blockchain data on token contracts, issuers, prices and chain locations, offering JSON APIs and embeddable widgets without requiring accounts or wallet connections. Published by Gwei, Inc., the site licenses its data under CC BY 4.0 and includes privacy‑focused static pages.
+
+**Areas:** Company · Finance · Blockchain · Tokenization · Data · API
+
+## Stocks On Chain on APIs.io
+
+Everything profiled for Stocks On Chain is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stocksonchain-io/](https://apis.io/providers/stocksonchain-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Stocks On Chain Actions.json API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-actions-json-api/) — The Actions.json API from Stocks On Chain — 1 operation(s) for actions.json.
+- [Stocks On Chain Addresses.json API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-addresses-json-api/) — The Addresses.json API from Stocks On Chain — 1 operation(s) for addresses.json.
+- [Stocks On Chain Agent API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-agent-api/) — The Agent API from Stocks On Chain — 3 operation(s) for agent.
+- [Stocks On Chain Events.json API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-events-json-api/) — The Events.json API from Stocks On Chain — 1 operation(s) for events.json.
+- [Stocks On Chain Feedback API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-feedback-api/) — The Feedback API from Stocks On Chain — 1 operation(s) for feedback.
+- [Stocks On Chain History API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-history-api/) — The History API from Stocks On Chain — 2 operation(s) for history.
+- [Stocks On Chain Pulse.json API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-pulse-json-api/) — The Pulse.json API from Stocks On Chain — 1 operation(s) for pulse.json.
+- [Stocks On Chain Tickers.json API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-tickers-json-api/) — The Tickers.json API from Stocks On Chain — 1 operation(s) for tickers.json.
+- [Stocks On Chain Tokens API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-tokens-api/) — The Tokens API from Stocks On Chain — 1 operation(s) for tokens.
+- [Stocks On Chain Tokens.json API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-tokens-json-api/) — The Tokens.json API from Stocks On Chain — 1 operation(s) for tokens.json.
+- [Stocks On Chain Tradfi.json API](https://apis.io/apis/stocksonchain-io/stocksonchain-io-tradfi-json-api/) — The Tradfi.json API from Stocks On Chain — 1 operation(s) for tradfi.json.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Stocks On Chain Agentic Access](https://apis.io/agentic-access/stocksonchain-io/stocksonchain-io-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Stocks On Chain API Rules](https://apis.io/rules/stocksonchain-io/stocksonchain-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Stocks On Chain Domain Security](https://apis.io/security/stocksonchain-io/stocksonchain-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://stocksonchain.io/)
+- [API reference](https://stocksonchain.io/developers)
+- [Terms of service](https://stocksonchain.io/developers/terms)
+- [Privacy policy](https://stocksonchain.io/privacy)
+- [GitHub](https://github.com/stocksonchain)
+
+## API Evangelist rating
+
+**Kin Score 34.1** — thin · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 42.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 13.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 38.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | documented (partial credit) |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stocksonchain-io/](https://apis.io/providers/stocksonchain-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Stocks On Chain: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stocksonchain-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
